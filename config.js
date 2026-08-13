@@ -5,7 +5,7 @@ const SITE_CONFIG = {
     touristLink: "https://messinia.mobi/el/article/katalumata/enoikiazomena-domatia/aura-apartments-2-enoikiazomena-diamerismata/9676",
     wifi: {
         network: "VODAFONE",
-        password: "FyDZH6edRuF93De"
+        password: "FyDZH6edRuF93tDe"
     },
     entranceCode: "7284",
     keyBoxCode: "7284"
